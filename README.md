@@ -40,8 +40,8 @@ The **Laravel bKash** package simplifies integrating bKash’s tokenized payment
 
 ## Requirements
 
-- **PHP:** 8.0 or higher  
-- **Laravel:** 8.x or later  
+- **PHP:** 8.1 or higher  
+- **Laravel:** 10.x, 11.x, 12.x or 13.x (13.x needs PHP 8.3+)  
 - **cURL Extension:** Enabled
 
 ---
